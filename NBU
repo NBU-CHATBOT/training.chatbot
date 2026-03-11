@@ -87,5 +87,5 @@ return reply;
 
 function showAnswer(question){
 let response = answer(question);
-document.getElementById("chatbox").innerHTML += "<p>" + response + "</p>";
+document.getElementById("chatbox").innerHTML += "<div class='bot-message'>" + response + "</div>";
 }
